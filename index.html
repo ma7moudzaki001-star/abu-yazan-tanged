@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أبو يزن للتنجيد | انتريهات وصالونات وركن وستائر</title>
+<meta name="description" content="تصنيع وتنجيد انتريهات وركن وتفصيل ستائر بمقاسك وخامات مضمونة. تواصل معنا على واتساب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Kufi+Arabic:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --velvet:#0e3b36;
+  --velvet-deep:#0a2b27;
+  --brass:#b98a3e;
+  --brass-soft:#e3c98f;
+  --linen:#f5f4f0;
+  --paper:#ffffff;
+  --ink:#1b1f1e;
+  --muted:#5d6663;
+  --line:#d9d6cd;
+  --head:'Noto Kufi Arabic',sans-serif;
+  --body:'IBM Plex Sans Arabic',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--linen);color:var(--ink);line-height:1.9;font-size:1.05rem}
+a{color:inherit;text-decoration:none}
+img{display:block}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.container{max-width:1120px;margin:auto;padding:0 22px}
+section{padding:84px 0}
+h1,h2,h3{font-family:var(--head);line-height:1.5}
+h2{font-size:clamp(1.7rem,3vw,2.3rem);font-weight:800;color:var(--velvet)}
+.lead{color:var(--muted);max-width:52ch;margin-top:6px}
+
+/* خياطة: الخط المتقطع هو العنصر المميز للموقع */
+.seam{border:0;border-top:2px dashed var(--brass);opacity:.8}
+
+/* أزرار */
+.btn{display:inline-block;padding:13px 28px;border-radius:6px;font-family:var(--body);font-weight:600;font-size:1rem;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn-brass{background:var(--brass);color:#1b1408}
+.btn-brass:hover{background:var(--brass-soft)}
+.btn-ghost{border-color:var(--brass-soft);color:var(--brass-soft)}
+.btn-ghost:hover{background:var(--brass-soft);color:var(--velvet-deep)}
+.btn-velvet{background:var(--velvet);color:#fff}
+.btn-velvet:hover{background:var(--velvet-deep)}
+
+/* الهيدر */
+header{position:sticky;top:0;z-index:50;background:var(--velvet-deep);border-bottom:2px dashed var(--brass)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.logo{font-family:var(--head);font-weight:800;font-size:1.25rem;color:#fff}
+nav ul{display:flex;gap:28px;list-style:none}
+nav a{color:#d8e2df;font-size:.97rem;font-weight:500}
+nav a:hover{color:var(--brass-soft)}
+.nav .btn{padding:9px 20px;font-size:.95rem}
+
+/* الواجهة: تنجيد كابتونيه (أزرار ومعينات) */
+.hero{
+  padding:96px 0;
+  background-color:var(--velvet);
+  background-image:
+    radial-gradient(circle at 50% 50%, var(--brass) 0 3.5px, rgba(0,0,0,.35) 4px 7px, transparent 8px),
+    radial-gradient(circle at 50% 50%, var(--brass) 0 3.5px, rgba(0,0,0,.35) 4px 7px, transparent 8px),
+    linear-gradient(45deg, rgba(0,0,0,.22) 25%, transparent 25%, transparent 75%, rgba(0,0,0,.22) 75%),
+    linear-gradient(-45deg, rgba(255,255,255,.05) 25%, transparent 25%, transparent 75%, rgba(255,255,255,.05) 75%);
+  background-size:84px 84px;
+  background-position:0 0, 42px 42px, 0 0, 0 0;
+}
+.hero-panel{
+  max-width:760px;margin:auto;padding:54px 44px;text-align:center;
+  background:var(--velvet-deep);color:#fff;
+  outline:2px dashed var(--brass);outline-offset:-14px;
+  box-shadow:0 0 0 10px var(--velvet-deep);
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,2.9rem);font-weight:800;margin-bottom:14px}
+.hero p{color:#cfe0dc;max-width:46ch;margin:0 auto 28px}
+.hero .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+/* الخدمات */
+.services-head{margin-bottom:36px}
+.service-list{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.service{padding:28px 0;border-top:2px dashed var(--brass)}
+.service h3{font-size:1.4rem;font-weight:700;color:var(--velvet);margin-bottom:4px}
+.service p{color:var(--muted);margin-bottom:10px}
+.service a{font-weight:600;color:var(--velvet);border-bottom:2px solid var(--brass);padding-bottom:1px}
+.service a:hover{color:var(--brass)}
+
+/* ليه تختارنا */
+.why{background:var(--paper)}
+.why-wrap{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start}
+.why-head{position:sticky;top:100px}
+.why-item{padding:22px 0;border-bottom:1px solid var(--line)}
+.why-item:first-child{padding-top:0}
+.why-item:last-child{border-bottom:0}
+.why-item h3{font-size:1.15rem;font-weight:700;margin-bottom:2px}
+.why-item p{color:var(--muted)}
+
+/* المعرض */
+.gallery-head{margin-bottom:26px}
+.filters{display:flex;gap:26px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:28px}
+.filters button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 0;margin-bottom:-1px;font-family:var(--body);font-size:1rem;font-weight:600;color:var(--muted);cursor:pointer}
+.filters button:hover{color:var(--velvet)}
+.filters button.active{color:var(--velvet);border-bottom-color:var(--brass)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.shot{aspect-ratio:4/5;position:relative;overflow:hidden;border-radius:4px;cursor:pointer;
+  background-color:var(--velvet);
+  background-image:
+    radial-gradient(circle, var(--brass) 0 2.5px, transparent 3px),
+    linear-gradient(45deg, rgba(0,0,0,.22) 25%, transparent 25%, transparent 75%, rgba(0,0,0,.22) 75%);
+  background-size:44px 44px}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.shot:hover img{transform:scale(1.04)}
+.shot span{position:absolute;right:0;left:0;bottom:0;padding:26px 14px 12px;color:#fff;font-weight:500;font-size:.97rem;background:linear-gradient(transparent,rgba(5,20,18,.85))}
+.more-wrap{margin-top:34px;text-align:center}
+.count{color:var(--muted);font-size:.9rem;margin-top:10px}
+
+/* طريقة الشغل: هنا الترقيم منطقي لأنها خطوات بالترتيب */
+.process{background:var(--paper)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:40px;counter-reset:s}
+.step{border-top:2px dashed var(--brass);padding-top:18px}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--velvet);color:var(--brass-soft);font-family:var(--head);font-weight:700;margin-bottom:12px}
+.step h3{font-size:1.1rem;font-weight:700}
+.step p{color:var(--muted);font-size:.97rem}
+
+/* التواصل */
+.contact{background:var(--velvet-deep);color:#fff}
+.contact h2{color:#fff}
+.cwrap{display:grid;grid-template-columns:5fr 6fr;gap:56px;align-items:start}
+.contact .lead{color:#b9cbc7}
+.info{margin-top:28px;display:grid;gap:16px}
+.info div{padding-top:14px;border-top:2px dashed rgba(185,138,62,.7)}
+.info small{display:block;color:var(--brass-soft);font-size:.88rem}
+.info a,.info span{font-size:1.15rem;font-weight:500}
+form{background:var(--linen);color:var(--ink);padding:30px;border-radius:6px;display:grid;gap:14px}
+label{font-weight:600;font-size:.95rem;display:grid;gap:4px}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:6px;font-family:var(--body);font-size:1rem;background:#fff;color:var(--ink)}
+textarea{min-height:100px;resize:vertical}
+form .btn{width:100%}
+
+footer{background:#061e1b;color:#9fb3af;text-align:center;padding:22px;font-size:.9rem}
+.float-wa{position:fixed;bottom:18px;left:18px;z-index:60;background:#1faa59;color:#fff;font-weight:600;padding:12px 20px;border-radius:40px;box-shadow:0 6px 18px rgba(0,0,0,.3);font-size:.97rem}
+.float-wa:hover{background:#188a47}
+
+/* الكتالوج */
+.service h3[data-open]{cursor:pointer}
+.catalog-btn{display:inline-block;margin-inline-end:20px;background:var(--velvet);color:#fff;border:0;border-radius:6px;padding:8px 18px;font-family:var(--body);font-weight:600;font-size:.95rem;cursor:pointer}
+.catalog-btn:hover{background:var(--brass);color:#1b1408}
+.catalog{position:fixed;inset:0;z-index:90;background:var(--linen);overflow-y:auto;display:none}
+.catalog.open{display:block}
+.catalog-bar{position:sticky;top:0;z-index:2;background:var(--velvet-deep);border-bottom:2px dashed var(--brass);display:flex;align-items:center;justify-content:space-between;padding:12px 22px;gap:12px}
+.catalog-bar h2{color:#fff;font-size:1.2rem}
+.catalog-actions{display:flex;gap:14px;align-items:center}
+.catalog-actions .btn{padding:8px 18px;font-size:.92rem}
+.catalog-close{background:none;border:0;color:#fff;font-size:2.3rem;line-height:1;cursor:pointer}
+.catalog-body{padding-top:28px;padding-bottom:60px}
+
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:100;display:none;flex-direction:column;gap:14px;align-items:center;justify-content:center;padding:20px}
+.lightbox #lbImg{max-height:74vh}
+.lightbox .cap{color:#fff;font-weight:600;font-size:1.05rem}
+.lightbox .btn{padding:9px 22px;font-size:.95rem}
+.lightbox.open{display:flex}
+.lightbox img{max-width:100%;max-height:90vh;border-radius:4px}
+.lightbox .close{position:absolute;top:14px;left:20px;color:#fff;font-size:2.4rem;cursor:pointer;line-height:1}
+
+@media(max-width:860px){
+  nav ul{display:none}
+  section{padding:58px 0}
+  .hero{padding:48px 0}
+  .hero-panel{padding:40px 22px;margin:0 10px}
+  .service-list{grid-template-columns:1fr}
+  .why-wrap,.cwrap{grid-template-columns:1fr;gap:30px}
+  .why-head{position:static}
+  .steps{grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px){
+  .steps{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr 1fr;gap:10px}
+  .shot span{font-size:.85rem;padding:20px 8px 8px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#top" class="logo">أبو يزن للتنجيد</a>
+    <nav aria-label="القائمة الرئيسية">
+      <ul>
+        <li><a href="#services">خدماتنا</a></li>
+        <li><a href="#why">ليه تختارنا</a></li>
+        <li><a href="#gallery">أعمالنا</a></li>
+        <li><a href="#steps">طريقة الشغل</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-brass" href="https://wa.me/201000000000" target="_blank" rel="noopener">كلمنا واتساب</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="container">
+      <div class="hero-panel">
+        <h1>تنجيد انتريهات وصالونات وركن وستائر بتفصيل على مقاسك</h1>
+        <p>ورشة بتشتغل بإيدها: خشب وإسفنج وقماش مختارين، وتشطيب نضيف، وتوصيل وتركيب لحد البيت.</p>
+        <div class="btns">
+          <a class="btn btn-brass" href="https://wa.me/201000000000" target="_blank" rel="noopener">اطلب عرض سعر</a>
+          <a class="btn btn-ghost" href="#gallery">شوف أعمالنا</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="container">
+      <div class="services-head">
+        <h2>خدماتنا</h2>
+        <p class="lead">كل اللي بيتك محتاجه من تنجيد وستائر في ورشة واحدة.</p>
+      </div>
+      <div class="service-list">
+        <div class="service" data-cat="entree">
+          <h3>انتريهات</h3>
+          <p>انتريه كلاسيك أو مودرن بالتصميم والقماش اللي تختاره، وبأحجام تناسب الصالون.</p>
+          <a href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%88%D8%B2%20%D8%A3%D8%B3%D8%A7%D9%84%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%86%D8%AA%D8%B1%D9%8A%D9%87" target="_blank" rel="noopener">اسأل عن السعر</a>
+        </div>
+        <div class="service" data-cat="salon">
+          <h3>صالون</h3>
+          <p>صالون كامل بتصميمك: كنب وفوتيه وترابيزات بخامات قوية وتنجيد متقن يليق بالاستقبال.</p>
+          <a href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%88%D8%B2%20%D8%A3%D8%B3%D8%A7%D9%84%20%D8%B9%D9%84%D9%89%20%D8%B5%D8%A7%D9%84%D9%88%D9%86" target="_blank" rel="noopener">اسأل عن السعر</a>
+        </div>
+        <div class="service" data-cat="corner">
+          <h3>ركن</h3>
+          <p>ركن بمقاسات مخصوصة على حسب مساحة الأوضة، مريح في القعدة وثابت مع الاستخدام.</p>
+          <a href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%88%D8%B2%20%D8%A3%D8%B3%D8%A7%D9%84%20%D8%B9%D9%84%D9%89%20%D8%B1%D9%83%D9%86" target="_blank" rel="noopener">اسأل عن السعر</a>
+        </div>
+        <div class="service" data-cat="curtain">
+          <h3>ستائر</h3>
+          <p>تفصيل وتركيب ستائر: بلاك أوت وشيفون ورول، مع قياس ومعاينة في مكانك.</p>
+          <a href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%88%D8%B2%20%D8%A3%D8%B3%D8%A7%D9%84%20%D8%B9%D9%84%D9%89%20%D8%B3%D8%AA%D8%A7%D8%A6%D8%B1" target="_blank" rel="noopener">اسأل عن السعر</a>
+        </div>
+        <div class="service" data-cat="renew">
+          <h3>تجديد وتنجيد</h3>
+          <p>بنرجّع أثاثك القديم شكله جديد: تغيير القماش والإسفنج وتصليح الهيكل.</p>
+          <a href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%88%D8%B2%20%D8%A3%D8%B3%D8%A7%D9%84%20%D8%B9%D9%84%D9%89%20%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF" target="_blank" rel="noopener">اسأل عن السعر</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" class="why">
+    <div class="container why-wrap">
+      <div class="why-head">
+        <h2>ليه تختارنا؟</h2>
+        <p class="lead">لأن الشغل بيتعمل بإيد صنايعي شايف قدامه بيت حقيقي، مش مجرد طلبية.</p>
+      </div>
+      <div>
+        <div class="why-item"><h3>خامات مضمونة</h3><p>خشب قوي وإسفنج عالي الكثافة وأقمشة بتتحمل الاستخدام اليومي.</p></div>
+        <div class="why-item"><h3>تشطيب نضيف</h3><p>اهتمام بالخياطة والزرايا والتفاصيل الصغيرة اللي بتفرق في الشكل النهائي.</p></div>
+        <div class="why-item"><h3>التزام بالمواعيد</h3><p>بنتفق على ميعاد التسليم من الأول ونلتزم بيه.</p></div>
+        <div class="why-item"><h3>سعر واضح</h3><p>بتعرف السعر قبل ما نبدأ، من غير مفاجآت في الآخر.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="container">
+      <div class="gallery-head">
+        <h2>أعمالنا</h2>
+        <p class="lead">نماذج من شغل اتسلّم لعملائنا.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="active" data-cat="all">الكل</button>
+        <button data-cat="entree">انتريهات</button>
+        <button data-cat="salon">صالونات</button>
+        <button data-cat="corner">ركن</button>
+        <button data-cat="curtain">ستائر</button>
+        <button data-cat="renew">تجديد</button>
+      </div>
+      <div class="gallery" id="gallery-grid"></div>
+      <div class="more-wrap">
+        <button class="btn btn-velvet" id="moreBtn">عرض المزيد</button>
+        <div class="count" id="count"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" class="process">
+    <div class="container">
+      <h2>طريقة الشغل</h2>
+      <p class="lead">من أول رسالة لحد ما الأثاث يوصل بيتك.</p>
+      <div class="steps">
+        <div class="step"><h3>تواصل معانا</h3><p>ابعتلنا صورة أو فكرة اللي عاوزه على واتساب.</p></div>
+        <div class="step"><h3>معاينة وعرض سعر</h3><p>بناخد المقاسات ونحدد الخامة ونديك السعر.</p></div>
+        <div class="step"><h3>التنفيذ</h3><p>بنبدأ الشغل ونبعتلك صور لمتابعة التقدم.</p></div>
+        <div class="step"><h3>التسليم والتركيب</h3><p>بنوصّل ونركّب ونتأكد إنك راضي عن الشغل.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container cwrap">
+      <div>
+        <h2>تواصل معنا</h2>
+        <p class="lead">ابعت طلبك وهنرد عليك في أقرب وقت.</p>
+        <div class="info">
+          <div><small>تليفون</small><a href="tel:+201000000000">01000000000</a></div>
+          <div><small>واتساب</small><a href="https://wa.me/201000000000" target="_blank" rel="noopener">01000000000</a></div>
+          <div><small>العنوان</small><span>اكتب عنوان الورشة هنا</span></div>
+          <div><small>مواعيد العمل</small><span>يوميًا من 9 ص إلى 9 م</span></div>
+        </div>
+      </div>
+      <form id="orderForm">
+        <label>اسمك<input type="text" id="name" required></label>
+        <label>رقم تليفونك<input type="tel" id="phone" required></label>
+        <label>نوع الطلب
+          <select id="service">
+            <option>انتريه</option>
+            <option>صالون</option>
+            <option>ركن</option>
+            <option>ستائر</option>
+            <option>تجديد وتنجيد</option>
+          </select>
+        </label>
+        <label>تفاصيل الطلب<textarea id="msg" placeholder="المقاس، اللون، أو أي ملاحظات"></textarea></label>
+        <button class="btn btn-velvet" type="submit">ابعت الطلب على واتساب</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="y"></span> أبو يزن للتنجيد. جميع الحقوق محفوظة.</footer>
+
+<a class="float-wa" href="https://wa.me/201000000000" target="_blank" rel="noopener">واتساب</a>
+
+<div class="catalog" id="catalog" role="dialog" aria-modal="true" aria-labelledby="catTitle">
+  <div class="catalog-bar">
+    <h2 id="catTitle"></h2>
+    <div class="catalog-actions">
+      <a class="btn btn-brass" id="catWa" href="#" target="_blank" rel="noopener">اسأل عن موديل</a>
+      <button class="catalog-close" id="catClose" aria-label="إغلاق الكتالوج">&times;</button>
+    </div>
+  </div>
+  <div class="container catalog-body">
+    <div class="gallery" id="catGrid"></div>
+    <div class="more-wrap">
+      <button class="btn btn-velvet" id="catMore">عرض المزيد</button>
+      <div class="count" id="catCount"></div>
+    </div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <span class="close">&times;</span>
+  <img id="lbImg" alt="">
+  <div class="cap" id="lbCap"></div>
+  <a class="btn btn-brass" id="lbWa" href="#" target="_blank" rel="noopener">اسأل عن الموديل ده</a>
+</div>
+
+<script>
+  /* =====================================================
+     قائمة الصور: كل صورة سطر واحد.
+     - src: مسار الصورة (حط الصور في فولدر اسمه images جنب الملف)
+     - cat: القسم  (entree = انتريه | salon = صالون | corner = ركن | curtain = ستائر | renew = تجديد)
+     - title: الوصف اللي يظهر على الصورة
+     سيب src فاضي "" وهيظهر مربع بنقشة التنجيد لحد ما تحط الصورة.
+     ===================================================== */
+  var PHOTOS = [
+    {src:"", cat:"entree",  title:"انتريه كلاسيك"},
+    {src:"", cat:"salon",   title:"صالون ملكي"},
+    {src:"", cat:"corner",  title:"ركن مودرن"},
+    {src:"", cat:"curtain", title:"ستائر بلاك أوت"},
+    {src:"", cat:"entree",  title:"انتريه مودرن"},
+    {src:"", cat:"corner",  title:"ركن شكل L"},
+    {src:"", cat:"curtain", title:"ستائر شيفون"},
+    {src:"", cat:"renew",   title:"تجديد كنبة"}
+    // مثال لصورة حقيقية:
+    // {src:"images/entree1.jpg", cat:"entree", title:"انتريه ملوكي"},
+  ];
+
+  var PAGE_SIZE = 12;
+  var WA_NUMBER = '201000000000'; // رقمك بصيغة 2010XXXXXXXX بدون + وبدون صفر في الأول
+  var currentCat = 'all', shown = 0;
+  var grid = document.getElementById('gallery-grid');
+  var moreBtn = document.getElementById('moreBtn');
+  var countEl = document.getElementById('count');
+
+  function filtered(){
+    return PHOTOS.filter(function(p){ return currentCat === 'all' || p.cat === currentCat; });
+  }
+
+  function render(reset){
+    var list = filtered();
+    if(reset){ grid.innerHTML = ''; shown = 0; }
+    var next = list.slice(shown, shown + PAGE_SIZE);
+    next.forEach(function(p){ grid.appendChild(makeShot(p)); });
+    shown += next.length;
+    moreBtn.style.display = shown < list.length ? 'inline-block' : 'none';
+    countEl.textContent = list.length ? ('عرض ' + shown + ' من ' + list.length) : 'لا توجد صور في هذا القسم';
+  }
+
+  document.getElementById('filters').addEventListener('click', function(e){
+    var b = e.target.closest('button'); if(!b) return;
+    document.querySelectorAll('#filters button').forEach(function(x){ x.classList.remove('active'); });
+    b.classList.add('active');
+    currentCat = b.dataset.cat;
+    render(true);
+  });
+  moreBtn.addEventListener('click', function(){ render(false); });
+
+  /* ---------- مربع الصورة + التكبير ---------- */
+  var lb = document.getElementById('lightbox');
+
+  function waLink(text){ return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text); }
+
+  function openLightbox(p){
+    document.getElementById('lbImg').src = p.src;
+    document.getElementById('lbImg').alt = p.title;
+    document.getElementById('lbCap').textContent = p.title;
+    document.getElementById('lbWa').href = waLink('عاوز أسأل عن: ' + p.title);
+    lb.classList.add('open');
+  }
+
+  function makeShot(p){
+    var d = document.createElement('div');
+    d.className = 'shot';
+    if(p.src){
+      var img = document.createElement('img');
+      img.src = p.src; img.alt = p.title; img.loading = 'lazy'; img.decoding = 'async';
+      d.appendChild(img);
+      d.addEventListener('click', function(){ openLightbox(p); });
+    }
+    var s = document.createElement('span'); s.textContent = p.title; d.appendChild(s);
+    return d;
+  }
+
+  lb.addEventListener('click', function(e){
+    if(e.target.id === 'lbWa') return;
+    lb.classList.remove('open');
+  });
+
+  /* ---------- الكتالوج (كل صور القسم) ---------- */
+  var CAT_TITLES = {
+    entree:'كتالوج الانتريهات', salon:'كتالوج الصالونات', corner:'كتالوج الركن',
+    curtain:'كتالوج الستائر', renew:'كتالوج التجديد والتنجيد'
+  };
+  var CAT_PAGE = 24, catList = [], catShown = 0;
+  var catEl = document.getElementById('catalog');
+  var catGrid = document.getElementById('catGrid');
+  var catMore = document.getElementById('catMore');
+  var catCount = document.getElementById('catCount');
+
+  function renderCatalog(){
+    var next = catList.slice(catShown, catShown + CAT_PAGE);
+    next.forEach(function(p){ catGrid.appendChild(makeShot(p)); });
+    catShown += next.length;
+    catMore.style.display = catShown < catList.length ? 'inline-block' : 'none';
+    catCount.textContent = catList.length
+      ? ('عرض ' + catShown + ' من ' + catList.length + ' صورة')
+      : 'لسه مفيش صور في القسم ده. كلمنا على واتساب وهنبعتلك نماذج.';
+  }
+
+  function openCatalog(cat){
+    catList = PHOTOS.filter(function(p){ return p.cat === cat; });
+    catShown = 0;
+    catGrid.innerHTML = '';
+    document.getElementById('catTitle').textContent = CAT_TITLES[cat];
+    document.getElementById('catWa').href = waLink('عاوز أسأل عن موديلات من ' + CAT_TITLES[cat].replace('كتالوج ', ''));
+    renderCatalog();
+    catEl.scrollTop = 0;
+    catEl.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeCatalog(){
+    catEl.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  catMore.addEventListener('click', renderCatalog);
+  document.getElementById('catClose').addEventListener('click', closeCatalog);
+  document.addEventListener('keydown', function(e){
+    if(e.key !== 'Escape') return;
+    if(lb.classList.contains('open')) lb.classList.remove('open');
+    else closeCatalog();
+  });
+
+  // زر الكتالوج جنب كل خدمة، وكمان الضغط على اسم الخدمة
+  document.querySelectorAll('.service[data-cat]').forEach(function(sv){
+    var cat = sv.dataset.cat;
+    var n = PHOTOS.filter(function(p){ return p.cat === cat && p.src; }).length;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'catalog-btn';
+    btn.textContent = n ? ('شوف الكتالوج (' + n + ' صورة)') : 'شوف الكتالوج';
+    btn.addEventListener('click', function(){ openCatalog(cat); });
+    sv.insertBefore(btn, sv.querySelector('a'));
+    var h = sv.querySelector('h3');
+    h.setAttribute('data-open', '');
+    h.addEventListener('click', function(){ openCatalog(cat); });
+  });
+
+  render(true);
+
+  document.getElementById('y').textContent = new Date().getFullYear();
+  document.getElementById('orderForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var text = 'مرحبًا، أنا ' + document.getElementById('name').value +
+      '\nرقمي: ' + document.getElementById('phone').value +
+      '\nالطلب: ' + document.getElementById('service').value +
+      '\nالتفاصيل: ' + document.getElementById('msg').value;
+    window.open('https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text), '_blank');
+  });
+</script>
+</body>
+</html>
