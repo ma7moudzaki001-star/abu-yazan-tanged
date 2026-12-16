@@ -360,7 +360,7 @@ footer{background:#061e1b;color:#9fb3af;text-align:center;padding:22px;font-size
   <div class="cap" id="lbCap"></div>
   <a class="btn btn-brass" id="lbWa" href="#" target="_blank" rel="noopener">اسأل عن الموديل ده</a>
 </div>
-
+<script src="photos.js"></script>
 <script>
   /* =====================================================
      قائمة الصور: كل صورة سطر واحد.
@@ -369,7 +369,7 @@ footer{background:#061e1b;color:#9fb3af;text-align:center;padding:22px;font-size
      - title: الوصف اللي يظهر على الصورة
      سيب src فاضي "" وهيظهر مربع بنقشة التنجيد لحد ما تحط الصورة.
      ===================================================== */
-  var PHOTOS = [
+  var PHOTOS = window.PHOTOS_DATA || [
     {src:"", cat:"entree",  title:"انتريه كلاسيك"},
     {src:"", cat:"salon",   title:"صالون ملكي"},
     {src:"", cat:"corner",  title:"ركن مودرن"},
@@ -381,7 +381,11 @@ footer{background:#061e1b;color:#9fb3af;text-align:center;padding:22px;font-size
     // مثال لصورة حقيقية:
     // {src:"images/entree1.jpg", cat:"entree", title:"انتريه ملوكي"},
   ];
-
+var LABELS = {entree:'انتريه', salon:'صالون', corner:'ركن', curtain:'ستائر', renew:'تجديد'};
+var _num = {};
+PHOTOS.forEach(function(p){
+  if(!p.title){ _num[p.cat] = (_num[p.cat] || 0) + 1; p.title = LABELS[p.cat] + ' ' + _num[p.cat]; }
+});
   var PAGE_SIZE = 12;
   var WA_NUMBER = '201000000000'; // رقمك بصيغة 2010XXXXXXXX بدون + وبدون صفر في الأول
   var currentCat = 'all', shown = 0;
