@@ -56,9 +56,24 @@ nav a:hover{color:var(--brass-soft)}
 .nav .btn{padding:9px 20px;font-size:.95rem}
 
 /* الواجهة: تنجيد كابتونيه (أزرار ومعينات) */
+/* الواجهة: صورة خلفية + طبقة تعتيم + نقشة الكابتونيه */
 .hero{
+  position:relative;
   padding:96px 0;
-  background-color:var(--velvet);
+  background-color:var(--velvet-deep);
+  background-image:
+    linear-gradient(180deg, rgba(10,43,39,.40), rgba(10,43,39,.50)),
+    url("images/hero.jpg");
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  opacity:.22;
   background-image:
     radial-gradient(circle at 50% 50%, var(--brass) 0 3.5px, rgba(0,0,0,.35) 4px 7px, transparent 8px),
     radial-gradient(circle at 50% 50%, var(--brass) 0 3.5px, rgba(0,0,0,.35) 4px 7px, transparent 8px),
@@ -67,12 +82,17 @@ nav a:hover{color:var(--brass-soft)}
   background-size:84px 84px;
   background-position:0 0, 42px 42px, 0 0, 0 0;
 }
+.hero > .container{position:relative;z-index:1}
+
 .hero-panel{
   max-width:760px;margin:auto;padding:54px 44px;text-align:center;
-  background:var(--velvet-deep);color:#fff;
+  background:rgba(10,43,39,.58);
+  backdrop-filter:blur(4px);
+  color:#fff;
   outline:2px dashed var(--brass);outline-offset:-14px;
-  box-shadow:0 0 0 10px var(--velvet-deep);
+  box-shadow:0 0 0 10px rgba(10,43,39,.45);
 }
+
 .hero h1{font-size:clamp(1.9rem,4.4vw,2.9rem);font-weight:800;margin-bottom:14px}
 .hero p{color:#cfe0dc;max-width:46ch;margin:0 auto 28px}
 .hero .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
@@ -209,7 +229,7 @@ footer{background:#061e1b;color:#9fb3af;text-align:center;padding:22px;font-size
         <h1>تنجيد انتريهات وصالونات وركن وستائر بتفصيل على مقاسك</h1>
         <p>ورشة بتشتغل بإيدها: خشب وإسفنج وقماش مختارين، وتشطيب نضيف، وتوصيل وتركيب لحد البيت.</p>
         <div class="btns">
-          <a class="btn btn-brass" href="https://wa.me/2010 11646398" target="_blank" rel="noopener">اطلب عرض سعر</a>
+          <a class="btn btn-brass" href="https://wa.me/201011646398" target="_blank" rel="noopener">اطلب عرض سعر</a>
           <a class="btn btn-ghost" href="#gallery">شوف أعمالنا</a>
         </div>
       </div>
